@@ -20,3 +20,7 @@ The exercise are centered arond a simple synchronous design (an 8-bit up/down bi
 2. Interactive Demo!       - [Digital JS](https://digitaljs.tilk.eu/)
 3. Directed Verification!  - srcipts/verilator.sh  , scripts/sim.sh
 4. Extensions!             - extending the design.
+
+---
+
+Part of **[SHaRC](https://sheffield-chip-design-team.github.io/SHaRC/)**, the University of Sheffield's student-led chip design group.
